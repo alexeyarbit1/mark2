@@ -25,7 +25,7 @@ from playwright.async_api import async_playwright, Page, Browser
 from playwright.async_api import TimeoutError as PlaywrightTimeoutError
 
 # ---------- настройки бота ----------
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8686276466:AAEYgo-bdiu5nmbdtE6Gcyjo0JVK9AbL7BY")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8878353684:AAFlO8pB0bwNMsxsNjG68mLONCE9zxW5o0I")
 TARGET_URL = "https://web.max.ru"
 QR_SELECTOR = "div.qr, .qr-container, div[data-testid='qr-code']" 
 LOGIN_TIMEOUT = 60_000
